@@ -1,0 +1,27 @@
+# ===== IDE / Workspace =====
+.metadata/
+.recommenders/
+.vscode/
+.idea/
+
+# ===== Java / Spring Boot =====
+**/target/
+**/*.log
+**/.classpath
+**/.project
+**/.settings/
+
+# ===== Node / React =====
+**/node_modules/
+**/dist/
+**/build/
+
+# ===== Docker / Large Binaries =====
+# Ignore the heavy images causing the push error
+docker-images/*.tar
+*.tar.gz
+*.iso
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
